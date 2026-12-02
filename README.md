@@ -29,3 +29,8 @@ node filename.js
 ## Purpose
 
 This repository documents my JavaScript learning journey through practical exercises and coding challenges.
+
+
+## Learning Progress
+
+Currently learning Git and GitHub workflows.
