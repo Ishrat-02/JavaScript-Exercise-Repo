@@ -22,9 +22,9 @@ A collection of beginner-level JavaScript exercises created to practice programm
 3. Open a JavaScript file in the terminal.
 4. Run the file using Node.js:
 
-```bash
+
 node filename.js
-```
+
 
 ## Purpose
 
